@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SunithKumar M  | Engineering Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"/>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fa;
+color:#222;
+scroll-behavior:smooth;
+}
+
+.navbar{
+background:#0B1F3A;
+}
+
+.navbar-brand,
+.nav-link{
+color:white!important;
+font-weight:500;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(135deg,#0B1F3A,#154c79);
+display:flex;
+align-items:center;
+color:white;
+}
+
+.hero img{
+    width:280px;
+    height:280px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid rgba(255,255,255,.3);
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+    transition:.4s;
+}
+
+.hero img:hover{
+    transform:scale(1.05);
+}
+
+.hero h1{
+font-size:55px;
+font-weight:700;
+}
+
+.hero h3{
+color:#00d4ff;
+}
+
+.btn-custom{
+background:#00d4ff;
+color:black;
+font-weight:600;
+padding:12px 30px;
+border-radius:30px;
+}
+
+.section-title{
+font-weight:700;
+color:#0B1F3A;
+margin-bottom:40px;
+position:relative;
+}
+
+.section-title::after{
+content:"";
+width:70px;
+height:4px;
+background:#00d4ff;
+display:block;
+margin-top:10px;
+}
+
+.card{
+border:none;
+border-radius:15px;
+transition:.3s;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.skill-box{
+background:white;
+padding:20px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+margin-bottom:20px;
+}
+
+.progress{
+height:8px;
+}
+
+.timeline{
+border-left:4px solid #00d4ff;
+padding-left:25px;
+}
+
+.timeline-item{
+margin-bottom:35px;
+}
+
+footer{
+background:#0B1F3A;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.social a{
+font-size:24px;
+margin:10px;
+color:white;
+transition:.3s;
+}
+
+.social a:hover{
+color:#00d4ff;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="#">SK</a>
+
+<button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+
+<li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+
+<li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+
+<li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+
+<li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-7" data-aos="fade-right">
+
+<h4>Hello, I'm</h4>
+
+<h1>Sunithkumar M </h1>
+
+<h3>Engineering Student</h3>
+
+<p class="mt-4">
+Passionate engineering student specializing in Cloud Computing,
+Web Development, Artificial Intelligence, and IoT. I enjoy building
+innovative software solutions that solve real-world problems.
+</p>
+
+<a href="#contact" class="btn btn-custom mt-3">
+Hire Me
+</a>
+
+</div>
+
+<div class="col-lg-5 text-center" data-aos="fade-left">
+
+<img src="sunith.png" alt="Sunith Kumar" class="img-fluid">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="py-5" id="about">
+
+<div class="container">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="row">
+
+<div class="col-lg-6">
+
+<p>
+
+I am an engineering student passionate about software engineering,
+cloud technologies, cybersecurity, blockchain, and modern web
+development. I enjoy solving technical challenges and continuously
+learning new technologies.
+
+</p>
+
+</div>
+
+<div class="col-lg-6">
+
+<table class="table">
+
+<tr>
+<th>Name</th>
+<td>SunithKumar M</td>
+</tr>
+
+<tr>
+<th>Degree</th>
+<td>B.E Computer Science</td>
+</tr>
+
+<tr>
+<th>Email</th>
+<td>yourmail@gmail.com</td>
+</tr>
+
+<tr>
+<th>Location</th>
+<td>India</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="py-5 bg-light" id="skills">
+
+<div class="container">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="skill-box">
+
+<i class="fab fa-html5 fa-3x text-danger"></i>
+
+<h5 class="mt-3">HTML & CSS</h5>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-primary" style="width:95%"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-box">
+
+<i class="fab fa-js fa-3x text-warning"></i>
+
+<h5 class="mt-3">JavaScript</h5>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-success" style="width:85%"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-box">
+
+<i class="fas fa-cloud fa-3x text-info"></i>
+
+<h5 class="mt-3">Cloud Computing</h5>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-info" style="width:90%"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-box">
+
+<i class="fab fa-python fa-3x text-primary"></i>
+
+<h5 class="mt-3">Python</h5>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-dark" style="width:88%"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-box">
+
+<i class="fas fa-database fa-3x text-success"></i>
+
+<h5 class="mt-3">SQL</h5>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-danger" style="width:80%"></div>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="skill-box">
+
+<i class="fas fa-network-wired fa-3x text-secondary"></i>
+
+<h5 class="mt-3">Networking</h5>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-warning" style="width:75%"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="py-5" id="projects">
+
+<div class="container">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card p-4">
+
+<h4>Farm to Fork Traceability</h4>
+
+<p>
+Blockchain-based agricultural supply chain tracking system.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4">
+
+<h4>Smart Home System</h4>
+
+<p>
+IoT-powered smart home appliance automation platform.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4">
+
+<h4>Cloud File Storage</h4>
+
+<p>
+Secure cloud-based document storage with authentication.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section class="py-5 bg-light" id="education">
+
+<div class="container">
+
+<h2 class="section-title">Education</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h4>Bachelor of Engineering</h4>
+
+<p>Computer Science and Engineering</p>
+
+<small>2023 - Present</small>
+
+</div>
+
+<div class="timeline-item">
+
+<h4>Higher Secondary</h4>
+
+<p>Science Stream</p>
+
+<small>Completed</small>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+</div>
+
+<div class="col-lg-6">
+
+<h4>Let's Connect</h4>
+
+<p><i class="fas fa-envelope"></i> sunithKumar0411@gmail.com</p>
+
+<p><i class="fas fa-phone"></i> +91 7010126546</p>
+
+<p><i class="fas fa-location-dot"></i> Chennai,Tamil Nadu, India</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-github"></i></a>
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 SunithKumar M  | Professional Engineering Portfolio
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:1000,
+once:true
+});
+</script>
+
+</body>
+</html>
